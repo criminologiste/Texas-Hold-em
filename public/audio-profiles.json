@@ -1,0 +1,329 @@
+{
+  "sounds": {
+    "/sound-clips/french-check.wav": {
+      "url": "/sound-clips/r22-french-check.wav",
+      "duration": 1.44
+    },
+    "/sound-clips/french-shoes.wav": {
+      "url": "/sound-clips/r22-french-shoes.wav",
+      "duration": 1.391
+    },
+    "/sound-clips/french-fair.wav": {
+      "url": "/sound-clips/r22-french-fair.wav",
+      "duration": 2.134
+    },
+    "/sound-clips/french-no-look.wav": {
+      "url": "/sound-clips/r22-french-no-look.wav",
+      "duration": 3.205
+    },
+    "/sound-clips/chow-laugh.wav": {
+      "url": "/sound-clips/r21-chow-laugh.wav",
+      "duration": 3.65
+    },
+    "/sound-clips/god-entrance.wav": {
+      "url": "/sound-clips/r21-god-entrance.wav",
+      "duration": 4.75
+    },
+    "/sound-uploads/1789476130027-PWKRlt89kYhT.wav": {
+      "url": "/sound-clips/r22-cec-what.wav",
+      "duration": 1.443
+    },
+    "/sound-uploads/1789476130181-hUCnkhiK4GSD.wav": {
+      "url": "/sound-clips/r22-cec-yes.wav",
+      "duration": 1.252
+    },
+    "/sound-uploads/1789476130529-A2OBv4ghDLJ6.wav": {
+      "url": "/sound-clips/r22-cec-support.wav",
+      "duration": 3.071
+    },
+    "/sound-uploads/1789476130875-egCQIPOPyChc.wav": {
+      "url": "/sound-clips/r22-cec-again.wav",
+      "duration": 2.363
+    },
+    "/sound-uploads/1789476131215-GXVF0L945H32.wav": {
+      "url": "/sound-clips/r22-zixia-fairy.wav",
+      "duration": 2.61
+    },
+    "/sound-uploads/1789476131812-Z2wopO7tz5N7.wav": {
+      "url": "/sound-clips/r22-zixia-follow.wav",
+      "duration": 3.38
+    },
+    "/sound-uploads/1789476132092-pn-Lp1e1BrAU.wav": {
+      "url": "/sound-clips/r22-joey-name.wav",
+      "duration": 1.77
+    },
+    "/sound-uploads/1789476132243-w7ErBDJOIrGV.wav": {
+      "url": "/sound-clips/r22-joey-xiaoqian.wav",
+      "duration": 1.8
+    },
+    "/sound-uploads/1789476132525-guQYwqhQD_Dp.wav": {
+      "url": "/sound-clips/r22-empress-cannot.wav",
+      "duration": 2.28
+    },
+    "/sound-uploads/1789476132933-hlu9-WWJIqwK.wav": {
+      "url": "/sound-clips/r22-yitian-scared.wav",
+      "duration": 2.61
+    },
+    "/sound-uploads/1789476133273-NsgeC_6JbfZx.wav": {
+      "url": "/sound-clips/r22-chow-support.wav",
+      "duration": 3.412
+    },
+    "/sound-uploads/1789476133553-WyVVS9-JM4zE.wav": {
+      "url": "/sound-clips/r22-shanghai-open.wav",
+      "duration": 1.85
+    },
+    "/sound-uploads/1789476133701-EUSxKS96kCwB.wav": {
+      "url": "/sound-clips/r22-shanghai-first.wav",
+      "duration": 1.35
+    },
+    "/sound-uploads/1789476133917-EIdNVyWU39rB.wav": {
+      "url": "/sound-clips/r22-french-shove.wav",
+      "duration": 1.58
+    },
+    "/sound-uploads/1789476134128-mSD5gwrUR3RK.wav": {
+      "url": "/sound-clips/r22-french-okay.wav",
+      "duration": 1.66
+    },
+    "/sound-uploads/1789476134469-gZ_-sMOMeNPQ.wav": {
+      "url": "/sound-clips/r22-tony-finish.wav",
+      "duration": 2.695
+    },
+    "/sound-uploads/1789476134821-2MbOmKk2tYhM.wav": {
+      "url": "/sound-clips/r22-tony-vote.wav",
+      "duration": 3.075
+    },
+    "/sound-uploads/1789476135038-ox7wNJjxh3zO.wav": {
+      "url": "/sound-clips/r22-blackgold-no.wav",
+      "duration": 1.74
+    },
+    "/sound-uploads/1789476135387-3xdmCLLcQxdv.wav": {
+      "url": "/sound-clips/r22-jackie-refuse.wav",
+      "duration": 2.38
+    },
+    "/sound-uploads/1789476135793-og-0q-xioJrf.wav": {
+      "url": "/sound-clips/r22-jackie-effects.wav",
+      "duration": 3.02
+    },
+    "/sound-uploads/1789534915644-i6qJUhBOc7CO.wav": {
+      "url": "/sound-clips/r22-saint-fold.wav",
+      "duration": 1.55
+    },
+    "/sound-uploads/1789534915795-4rOqc3Q8PoGo.wav": {
+      "url": "/sound-clips/r22-saint-shove.wav",
+      "duration": 2.2
+    },
+    "/sound-uploads/1789534916074-x4cq4Q-vfHB0.wav": {
+      "url": "/sound-clips/r22-saint-again.wav",
+      "duration": 1.89
+    },
+    "/sound-uploads/1789534916226-EGj5YOQo8GYS.wav": {
+      "url": "/sound-clips/r22-saint-calm.wav",
+      "duration": 1.065
+    },
+    "/sound-uploads/1789534916383-XrzshA4DINKZ.wav": {
+      "url": "/sound-clips/r22-knight-start.wav",
+      "duration": 3.0
+    },
+    "/sound-uploads/1789534916530-NGLhNfmCXKns.wav": {
+      "url": "/sound-clips/r22-knight-call.wav",
+      "duration": 1.45
+    },
+    "/sound-uploads/1789534916744-kXo1YCxAR607.wav": {
+      "url": "/sound-clips/r22-knight-shove.wav",
+      "duration": 1.62
+    },
+    "/sound-uploads/1789534916958-fCknjUfeXFM_.wav": {
+      "url": "/sound-clips/r22-knight-confidence.wav",
+      "duration": 1.48
+    },
+    "/sound-uploads/1789534917119-l73yLn9z8y2n.wav": {
+      "url": "/sound-clips/r22-knight-fear.wav",
+      "duration": 1.37
+    },
+    "/pending/saint-you-can-fold.wav": {
+      "url": "/sound-clips/r21-saint-you-can-fold.wav",
+      "duration": 1.25
+    },
+    "/pending/knight-wait.wav": {
+      "url": "/sound-clips/r21-knight-wait.wav",
+      "duration": 1.4
+    },
+    "/pending/knight-okay.wav": {
+      "url": "/sound-clips/r21-knight-okay.wav",
+      "duration": 2.55
+    },
+    "/pending/knight-belief.wav": {
+      "url": "/sound-clips/r21-knight-belief.wav",
+      "duration": 1.87
+    },
+    "/sound-clips/r21-french-check.wav": {
+      "url": "/sound-clips/r22-french-check.wav",
+      "duration": 1.44
+    },
+    "/sound-clips/r21-french-shoes.wav": {
+      "url": "/sound-clips/r22-french-shoes.wav",
+      "duration": 1.391
+    },
+    "/sound-clips/r21-french-fair.wav": {
+      "url": "/sound-clips/r22-french-fair.wav",
+      "duration": 2.134
+    },
+    "/sound-clips/r21-french-no-look.wav": {
+      "url": "/sound-clips/r22-french-no-look.wav",
+      "duration": 3.205
+    },
+    "/sound-clips/r21-cec-what.wav": {
+      "url": "/sound-clips/r22-cec-what.wav",
+      "duration": 1.443
+    },
+    "/sound-clips/r21-cec-yes.wav": {
+      "url": "/sound-clips/r22-cec-yes.wav",
+      "duration": 1.252
+    },
+    "/sound-clips/r21-cec-support.wav": {
+      "url": "/sound-clips/r22-cec-support.wav",
+      "duration": 3.071
+    },
+    "/sound-clips/r21-cec-again.wav": {
+      "url": "/sound-clips/r22-cec-again.wav",
+      "duration": 2.363
+    },
+    "/sound-clips/r21-zixia-fairy.wav": {
+      "url": "/sound-clips/r22-zixia-fairy.wav",
+      "duration": 2.61
+    },
+    "/sound-clips/r21-zixia-follow.wav": {
+      "url": "/sound-clips/r22-zixia-follow.wav",
+      "duration": 3.38
+    },
+    "/sound-clips/r21-joey-name.wav": {
+      "url": "/sound-clips/r22-joey-name.wav",
+      "duration": 1.77
+    },
+    "/sound-clips/r21-joey-xiaoqian.wav": {
+      "url": "/sound-clips/r22-joey-xiaoqian.wav",
+      "duration": 1.8
+    },
+    "/sound-clips/r21-empress-cannot.wav": {
+      "url": "/sound-clips/r22-empress-cannot.wav",
+      "duration": 2.28
+    },
+    "/sound-clips/r21-yitian-scared.wav": {
+      "url": "/sound-clips/r22-yitian-scared.wav",
+      "duration": 2.61
+    },
+    "/sound-clips/r21-chow-support.wav": {
+      "url": "/sound-clips/r22-chow-support.wav",
+      "duration": 3.412
+    },
+    "/sound-clips/r21-shanghai-open.wav": {
+      "url": "/sound-clips/r22-shanghai-open.wav",
+      "duration": 1.85
+    },
+    "/sound-clips/r21-shanghai-first.wav": {
+      "url": "/sound-clips/r22-shanghai-first.wav",
+      "duration": 1.35
+    },
+    "/sound-clips/r21-french-shove.wav": {
+      "url": "/sound-clips/r22-french-shove.wav",
+      "duration": 1.58
+    },
+    "/sound-clips/r21-french-okay.wav": {
+      "url": "/sound-clips/r22-french-okay.wav",
+      "duration": 1.66
+    },
+    "/sound-clips/r21-tony-finish.wav": {
+      "url": "/sound-clips/r22-tony-finish.wav",
+      "duration": 2.695
+    },
+    "/sound-clips/r21-tony-vote.wav": {
+      "url": "/sound-clips/r22-tony-vote.wav",
+      "duration": 3.075
+    },
+    "/sound-clips/r21-blackgold-no.wav": {
+      "url": "/sound-clips/r22-blackgold-no.wav",
+      "duration": 1.74
+    },
+    "/sound-clips/r21-jackie-refuse.wav": {
+      "url": "/sound-clips/r22-jackie-refuse.wav",
+      "duration": 2.38
+    },
+    "/sound-clips/r21-jackie-effects.wav": {
+      "url": "/sound-clips/r22-jackie-effects.wav",
+      "duration": 3.02
+    },
+    "/sound-clips/r21-saint-fold.wav": {
+      "url": "/sound-clips/r22-saint-fold.wav",
+      "duration": 1.55
+    },
+    "/sound-clips/r21-saint-shove.wav": {
+      "url": "/sound-clips/r22-saint-shove.wav",
+      "duration": 2.2
+    },
+    "/sound-clips/r21-saint-again.wav": {
+      "url": "/sound-clips/r22-saint-again.wav",
+      "duration": 1.89
+    },
+    "/sound-clips/r21-saint-calm.wav": {
+      "url": "/sound-clips/r22-saint-calm.wav",
+      "duration": 1.065
+    },
+    "/sound-clips/r21-knight-start.wav": {
+      "url": "/sound-clips/r22-knight-start.wav",
+      "duration": 3.0
+    },
+    "/sound-clips/r21-knight-call.wav": {
+      "url": "/sound-clips/r22-knight-call.wav",
+      "duration": 1.45
+    },
+    "/sound-clips/r21-knight-shove.wav": {
+      "url": "/sound-clips/r22-knight-shove.wav",
+      "duration": 1.62
+    },
+    "/sound-clips/r21-knight-confidence.wav": {
+      "url": "/sound-clips/r22-knight-confidence.wav",
+      "duration": 1.48
+    },
+    "/sound-clips/r21-knight-fear.wav": {
+      "url": "/sound-clips/r22-knight-fear.wav",
+      "duration": 1.37
+    },
+    "/sound-uploads/1789560355499-vSgCsAT27i7f.wav": {
+      "url": "/sound-clips/r22-saint-you-can-fold.wav",
+      "duration": 1.25
+    },
+    "/sound-uploads/1789560355773-z3BZO-Obo3wz.wav": {
+      "url": "/sound-clips/r22-knight-wait.wav",
+      "duration": 1.4
+    },
+    "/sound-uploads/1789560356180-LKxipGhbmDZZ.wav": {
+      "url": "/sound-clips/r22-knight-okay.wav",
+      "duration": 2.55
+    },
+    "/sound-uploads/1789560356529-CWnCXmkV3J6o.wav": {
+      "url": "/sound-clips/r22-knight-belief.wav",
+      "duration": 1.87
+    }
+  },
+  "music": {
+    "/music/1788551959288-q2RBrb94VV.mp3": 0.355631,
+    "/music/1788551945730-_Nri-i-LWa.mp3": 0.265155,
+    "/music/1788551936050-OBnupWwdcs.mp3": 0.267301,
+    "/music/1788551923531-uPWJotyzSd.mp3": 0.253513,
+    "/music/1788551914468-A1_tkD6A-3.mp3": 0.211349,
+    "/music/1788551906383-SBKJ_OTXwh.mp3": 0.251189,
+    "/music/1788551891738-Bv9dVzomso.mp3": 0.244062,
+    "/music/1788551875827-eG0uJE0vb8.mp3": 0.644169,
+    "/music/1788551862480-J_TMeUlJwv.mp3": 0.364334,
+    "/music/1788551851708-y2XckaZn8s.mp3": 0.226986,
+    "/music/1788551841332-_NnaIOvmc_.mp3": 0.169239,
+    "/music/1788551831817-PboYmJxINk.mp3": 0.230409,
+    "/music/1788551822011-Pr_t1hFqfW.mp3": 0.268225,
+    "/music/1788551808168-gA018TFtfX.mp3": 0.216023,
+    "/music/1788551796220-lK-rszXunw.mp3": 0.177419,
+    "/music/1788551784390-cZ-7PtjIq7.mp3": 0.196789,
+    "/music/1788551761696-BkcfnvSvre.mp3": 0.284446,
+    "/music/1788551746189-ZudPzuZfqB.mp3": 0.260916,
+    "/music/1788528586776-o16Ftgw1qi.mp3": 0.336899
+  }
+}

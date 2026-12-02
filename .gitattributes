@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.wav binary
+*.mp3 binary
+*.moc binary
+*.moc3 binary
+# Preserve upstream Live2D Animator motion files byte-for-byte.
+*.mtn binary

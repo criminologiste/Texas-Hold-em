@@ -1,0 +1,46 @@
+.registration-notice { display: flex; gap: 10px; align-items: flex-start; border: 1px solid #b49a5a66; border-radius: 7px; padding: 13px; margin-bottom: 16px; background: #66502120; color: #ebd39c; }
+.registration-notice > svg { flex-shrink: 0; margin-top: 2px; }
+.registration-notice strong { font-size: 13px; }
+.registration-notice p { font-size: 11px; line-height: 1.7; color: #b8c5b0; margin: 5px 0 0; }
+.registration-help { font-size: 11px; line-height: 1.6; color: #a2b499; margin: 12px 0 0; }
+.auth-inline-error { font-size: 12px; line-height: 1.7; background: #693a2b26; color: #efc3a0; border-left: 2px solid #c7996d; padding: 9px 12px; margin: 0 0 14px; }
+.account-review-section { grid-column: 1 / -1; }
+.account-review-section h2 { display: flex; align-items: center; gap: 8px; }
+.account-review-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.review-tabs { display: flex; flex-wrap: wrap; gap: 5px; }
+.review-tabs button { display: flex; align-items: center; gap: 6px; min-height: 39px; border: 1px solid #58704d; border-radius: 5px; padding: 7px 11px; background: #25372b; color: #adbea7; font-size: 12px; cursor: pointer; }
+.review-tabs button[aria-selected=true] { background: #494b2f; color: #f1d28d; border-color: #b3a66b; }
+.review-tabs span { font-size: 10px; border-radius: 4px; padding: 1px 4px; background: #030a0638; }
+.review-search { display: flex; align-items: center; gap: 7px; flex: 0 1 290px; color: #9bb498; }
+.review-search input { width: 100%; min-width: 0; min-height: 39px; font-size: 12px; }
+.account-review-list { margin-top: 12px; }
+.account-review-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 17px 0; border-bottom: 1px solid #acbc9e20; }
+.review-identity { min-width: 0; display: grid; gap: 5px; }
+.review-identity > strong { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; overflow-wrap: anywhere; }
+.review-identity > span { color: #b0c0a6; font-size: 12px; }
+.review-identity small { color: #8ea186; font-size: 10px; }
+.review-identity p { color: #d4b39a; font-size: 11px; margin: 3px 0 0; overflow-wrap: anywhere; }
+.review-status { display: inline-block; padding: 3px 6px; font-size: 9px; font-weight: normal; border-radius: 4px; background: #52452e; color: #efd79c; }
+.review-status.approved { background: #284735; color: #b6dfb5; }
+.review-status.rejected { background: #55382e; color: #efbb9a; }
+.review-status.disabled { background: #582c30; color: #ffb9b9; }
+.review-actions { display: flex; align-items: center; flex-shrink: 0; gap: 8px; }
+.review-actions button { min-height: 40px; padding: 7px 10px; font-size: 12px; }
+.review-reject { color: #edb9a2; }
+.review-enabled { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #a3c99c; }
+.review-empty { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 125px; color: #91a488; font-size: 12px; }
+.review-error { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #ebbea2; font-size: 12px; }
+.review-error button { color: #f1d9a8; border: 0; background: transparent; cursor: pointer; }
+.review-pagination { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.review-pagination > span { font-size: 11px; color: #9db492; }
+.review-rejection label { display: grid; gap: 7px; font-size: 12px; color: #cad8bd; margin-bottom: 16px; }
+.review-rejection textarea { width: 100%; resize: vertical; font-size: 12px; line-height: 1.6; }
+@media (max-width: 600px) {
+  .review-tabs { width: 100%; }
+  .review-tabs button { flex: 1; justify-content: center; padding: 7px; }
+  .review-search { flex-basis: 100%; }
+  .account-review-row { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .review-actions { align-self: flex-end; }
+  .account-review-section .section-heading { align-items: flex-start; gap: 10px; }
+  .account-review-section .section-heading > button { font-size: 11px; padding: 7px 9px; flex-shrink: 0; }
+}

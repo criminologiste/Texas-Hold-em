@@ -1,0 +1,77 @@
+.soundboard-dialog { width: min(620px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 20px; border: 1px solid #93a67c; border-radius: 14px; background: #17251d; color: #eaf0e2; overflow: auto; }
+.soundboard-dialog::backdrop { background: #020805b8; }
+.soundboard-dialog > header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.soundboard-dialog h2 { margin: 0; font-size: 22px; }
+.soundboard-dialog header p, .soundboard-help { color: #a5b49a; font-size: 12px; line-height: 1.7; margin: 7px 0 12px; }
+.soundboard-status { display: flex; justify-content: space-between; align-items: center; padding: 5px 10px; border-radius: 6px; background: #273b2b; color: #f0d590; font-size: 13px; }
+.soundboard-categories { display: flex; gap: 7px; margin: 12px 0; overflow-x: auto; padding-bottom: 5px; scrollbar-width: thin; }
+.soundboard-categories button { flex-shrink: 0; white-space: nowrap; border: 1px solid #617650; border-radius: 20px; background: #223428; color: #b6c5a8; padding: 7px 12px; cursor: pointer; }
+.soundboard-categories button[aria-pressed=true] { background: #e5c57d; color: #1c281e; }
+.soundboard-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.soundboard-grid article { min-width: 0; display: grid; align-content: space-between; gap: 9px; padding: 14px; background: #102017; border: 1px solid #6b7e5866; border-radius: 8px; }
+.soundboard-grid strong { overflow-wrap: anywhere; font-size: 15px; line-height: 1.5; }
+.soundboard-grid small { color: #95aa8b; font-size: 11px; }
+.soundboard-card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.soundboard-card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 5px; }
+.soundboard-favorite { flex: 0 0 36px; border: 0; border-radius: 6px; background: transparent; color: #a5b49a; }
+.soundboard-favorite[aria-pressed=true] { color: #efce83; }
+.topbar-actions .soundboard-entry { gap: 4px; width: auto; flex-basis: auto; padding: 0 7px; }
+.action-original-coverage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.action-original-coverage button { display: flex; align-items: stretch; flex-direction: column; gap: 6px; padding: 10px; font-size: 11px; text-align: left; min-width: 0; }
+.action-original-coverage button > span { display: flex; justify-content: space-between; color: #e5c57d; }
+.action-original-coverage strong { font-size: 12px; white-space: normal; overflow-wrap: anywhere; }
+.action-original-coverage small { color: #adbaa3; font-size: 10px; white-space: normal; }
+.soundboard-entry span { font-size: 11px; white-space: nowrap; }
+.soundboard-dialog[open] { display: flex; flex-direction: column; overflow: hidden; }
+.soundboard-dialog > :not(.soundboard-results) { flex-shrink: 0; }
+.soundboard-results { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.soundboard-search { margin-top: 10px; }
+.soundboard-clocks { display: block; font-size: 11px; color: #b8c5ab; margin-top: 3px; }
+.soundboard-categories { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; overflow: visible; }
+.soundboard-categories button { min-width: 0; padding: 7px 2px; font-size: 12px; }
+.raise-presets button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; }
+.raise-presets button small { max-width: 100%; white-space: normal; overflow-wrap: anywhere; font-size: 10px; font-variant-numeric: tabular-nums; opacity: .8; }
+.dealer-portrait .dealer-enlarge { position: absolute; right: 0; bottom: 0; display: grid; place-items: center; padding: 4px; border: 1px solid #d6c08a55; border-radius: 50%; background: #162b22; color: #e8d398; cursor: pointer; min-width: 28px; min-height: 28px; }
+.dealer-showcase { width: min(440px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 12px; border: 1px solid #c2ac70; border-radius: 16px; color: #eee3c6; background: radial-gradient(ellipse at 50% 70%, #39564a, #10221c 80%); overflow: auto; }
+.dealer-showcase::backdrop { background: #030906d9; }
+.dealer-showcase header { display: flex; align-items: center; justify-content: space-between; }
+.dealer-showcase > .live2d-dealer { position: relative; width: 100%; height: min(65dvh, 520px); }
+.dealer-showcase p { margin: 5px 0; text-align: center; color: #bbccbd; font-size: 11px; }
+@media (max-height: 480px) and (orientation: landscape) { .dealer-showcase { width: 340px; } .dealer-showcase > .live2d-dealer { height: calc(100dvh - 116px); } }
+@media (orientation: portrait) { .manual-landscape .dealer-showcase > .live2d-dealer { height: calc(100dvw - 116px); } }
+.featured-dealers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.featured-dealers img { height: 145px; }
+.dealer-enlarge, .dealer-showcase { pointer-events: auto; }
+.dealer-showcase .live2d-dealer canvas { object-fit: contain; }
+@media (orientation: portrait) { .manual-landscape .dealer-showcase { width: min(340px, calc(100dvh - 24px)); } }
+@media (max-width: 600px) { .soundboard-entry span { display: none; } }
+@media (max-height: 480px) and (orientation: landscape) { .soundboard-dialog { padding: 10px 14px; } .soundboard-dialog header p { display: none; } .soundboard-dialog h2 { font-size: 18px; } .soundboard-categories { margin: 6px 0; } .soundboard-help { margin: 4px 0 0; } .soundboard-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.soundboard-grid button { min-height: 40px; font-size: 12px; padding: 6px; }
+.soundboard-empty { padding: 26px 0; text-align: center; color: #abc19c; }
+.soundboard-search { display: block; width: 100%; min-height: 40px; font-size: 13px; }
+.danmaku-layer .sound-danmaku { background: #293d21ef; border-color: #eac86e; color: #fff3cc; box-shadow: 0 2px 16px #0008; }
+.admin-sound-clips { grid-column: 1 / -1; }
+.admin-sound-clips > p { font-size: 12px; color: #a6b69b; line-height: 1.7; }
+.sound-admin-settings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: end; margin: 16px 0; }
+.sound-admin-settings label, .sound-upload-form label { display: grid; gap: 7px; font-size: 12px; color: #cfdbc3; }
+.sound-admin-settings label:has([type=checkbox]) { display: flex; align-items: center; gap: 8px; min-height: 42px; }
+.sound-admin-settings input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--gold); }
+.sound-upload-form { display: grid; gap: 12px; border-top: 1px solid #abc09930; border-bottom: 1px solid #abc09930; padding: 18px 0; }
+.sound-upload-form input { max-width: 100%; min-width: 0; }
+.sound-trim { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sound-trim small { grid-column: 1 / -1; font-size: 11px; color: #a9ba9d; }
+.sound-upload-actions, .sound-admin-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+.sound-admin-list > article { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #a1b38c2b; }
+.sound-admin-list article > div:first-child { flex: 1 1 200px; display: grid; gap: 5px; }
+.sound-admin-list small { font-size: 11px; color: #bacbad; }
+.sound-admin-list p { margin: 0; color: #8d9f83; font-size: 10px; overflow-wrap: anywhere; }
+.sound-admin-actions button { min-height: 38px; padding: 7px 11px; font-size: 12px; }
+@media (max-width: 600px) { .soundboard-dialog { padding: 14px; } .soundboard-grid article { padding: 10px; } .soundboard-grid strong { font-size: 13px; } .soundboard-grid button { min-height: 42px; } }
+@media (orientation: portrait) {
+  .manual-landscape .soundboard-dialog { width: min(680px, calc(100dvh - 24px)); padding: 10px 14px; }
+  .manual-landscape .soundboard-dialog header p { display: none; }
+  .manual-landscape .soundboard-dialog h2 { font-size: 18px; }
+  .manual-landscape .soundboard-categories { margin: 6px 0; }
+  .manual-landscape .soundboard-help { margin: 4px 0 0; }
+  .manual-landscape .soundboard-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

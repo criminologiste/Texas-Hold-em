@@ -1,0 +1,24 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "lisailiu_3.moc3",
+    "Textures": [
+      "textures/texture_00.png"
+    ],
+    "Physics": "lisailiu_3.physics3.json",
+    "Motions": {
+      "Idle": [
+        {
+          "File": "motions/main_1.motion3.json",
+          "FadeInTime": 1,
+          "FadeOutTime": 1
+        },
+        {
+          "File": "motions/main_2.motion3.json",
+          "FadeInTime": 1,
+          "FadeOutTime": 1
+        }
+      ]
+    }
+  }
+}

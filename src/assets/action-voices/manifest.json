@@ -1,0 +1,386 @@
+[
+  {
+    "style": "sweet",
+    "voice": "zh-CN-XiaoyiNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.679,
+    "sha256": "02b3fe1d297c8d0cdcdd7652e71b91d11f0ef278dbdb0a4f5108bd4b90258291"
+  },
+  {
+    "style": "sweet",
+    "voice": "zh-CN-XiaoyiNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.234,
+    "sha256": "ac30c0f0f43c7e157243cf07ff8392f9120b0fb201847ca835190fcaa3ec9873"
+  },
+  {
+    "style": "sweet",
+    "voice": "zh-CN-XiaoyiNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 1.158,
+    "sha256": "588b0ee61f5e87cd3041988db8e12781e1828700ab374e1ec315bc1a97a38e5e"
+  },
+  {
+    "style": "sweet",
+    "voice": "zh-CN-XiaoyiNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.184,
+    "sha256": "757e4eb17fc861acc793d8eb405cd190f4e02aad3a020032e61c9c05b4c27ee8"
+  },
+  {
+    "style": "sweet",
+    "voice": "zh-CN-XiaoyiNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.401,
+    "sha256": "08e7f87b9cb6b58ed074a271ed49205ad85aa563eb4e1e736c4e2a22e7d56052"
+  },
+  {
+    "style": "sweet",
+    "voice": "zh-CN-XiaoyiNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 3.83,
+    "sha256": "a57045fda479ee78e77a8d69dd8bd1b853a605c24217d3f98389578b7714d3ce"
+  },
+  {
+    "style": "mature",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.469,
+    "sha256": "67e3d107a7279c1186d6543ed31529400eb761b375e6dbf57a491d66d5e07bcd"
+  },
+  {
+    "style": "mature",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.013,
+    "sha256": "6c67364eaaedeb1c16edb49774df59671f4475b37a3116d140d956f98a80656d"
+  },
+  {
+    "style": "mature",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 0.987,
+    "sha256": "518e4e622a7ad191fd5c87c14c36c97193e5346c30441b79dc8a918fdc84ce86"
+  },
+  {
+    "style": "mature",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.067,
+    "sha256": "9ab014a2b9809a3de1984f314e81a386bfa11a032b60a41e4fbe2af1ec1f631f"
+  },
+  {
+    "style": "mature",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.204,
+    "sha256": "2992f0a963c9fa6ba595136617efb76344d020eaa14fe268d4347f46dc623bb8"
+  },
+  {
+    "style": "mature",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 3.869,
+    "sha256": "c5b078d331af9302ed3cb85847cf6346c887c26585ef0b052782378eaaacfbc3"
+  },
+  {
+    "style": "soft",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.809,
+    "sha256": "0201a226695dc6d4ac8f277224ef603884fb154cc2843ff0e8055672a281b69f"
+  },
+  {
+    "style": "soft",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.308,
+    "sha256": "78aff8a993162a4a72726d6f1fd98bd5c7005cc3d21f9fb309624ffd73efb53d"
+  },
+  {
+    "style": "soft",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 1.234,
+    "sha256": "0000e082ea07bbcd1e69918f72306e01678cb712315c7eafb62909005e2a29a9"
+  },
+  {
+    "style": "soft",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.302,
+    "sha256": "f9e5788a11582a93dda4a7e088a39be216d41697b95e8ba30f252072ceb25b1a"
+  },
+  {
+    "style": "soft",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.505,
+    "sha256": "c792b6fbb274e45c6f63b3106b8423c1b850157ed12e25cb27b945fa1844b285"
+  },
+  {
+    "style": "soft",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 4.76,
+    "sha256": "17fccaab641ce7c0d87585849a20bcce6e7880841ef95537b40ea5da9412f33c"
+  },
+  {
+    "style": "graceful",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 2.167,
+    "sha256": "9e66be2dcd20f133f0ba1751c89d058014efe441e01c126e31a2723e7b2fdec2"
+  },
+  {
+    "style": "graceful",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.446,
+    "sha256": "9c4449bb4a9cd5cc47a8b0d8e549993582beb7d51617da4517151eedf8cd6659"
+  },
+  {
+    "style": "graceful",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 1.284,
+    "sha256": "3101477fd1f1f6f94b4ce275aa8171084bf8c923dbecbd86b4c8e2467e39c04b"
+  },
+  {
+    "style": "graceful",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.401,
+    "sha256": "8c2d6073676749a23c0018b51d36b181f6c69174129fc4c3169938b46076b680"
+  },
+  {
+    "style": "graceful",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.811,
+    "sha256": "780aedd801743575b4ab2abb79ade62ef0873906dded03da9f694dd1ff702e65"
+  },
+  {
+    "style": "graceful",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 5.455,
+    "sha256": "2c9189bf728690e255404ad9c6880fc656e7c5f260bf9fbe56cfd068f9953cbb"
+  },
+  {
+    "style": "sunny",
+    "voice": "zh-CN-YunxiNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.756,
+    "sha256": "0805b60ecf32bd60572f572e9a20a629c3a5a695b318a005240b7aa6c4b5e55a"
+  },
+  {
+    "style": "sunny",
+    "voice": "zh-CN-YunxiNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.471,
+    "sha256": "e69e97b0f35b1c045a1d31ae7f9a98daa39bb426560156380443427f05c7645c"
+  },
+  {
+    "style": "sunny",
+    "voice": "zh-CN-YunxiNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 1.291,
+    "sha256": "a10728bf3138c4bc187f6327217c9033d5b4137bf70e5bb40720c3e8e2745c76"
+  },
+  {
+    "style": "sunny",
+    "voice": "zh-CN-YunxiNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.297,
+    "sha256": "b7ae2a29c15497c6c8cd76a398e0b53ab69608f6093515882d4c6dcf7090f162"
+  },
+  {
+    "style": "sunny",
+    "voice": "zh-CN-YunxiNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.471,
+    "sha256": "f07cfd6c24aebb11d29f42ec637866bab16572e737cdc3bc2d892664ba0249c6"
+  },
+  {
+    "style": "sunny",
+    "voice": "zh-CN-YunxiNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 4.218,
+    "sha256": "fc8222346539b52a6f2ad62f6490d62095071c134955ad61e11de19851ba0ec0"
+  },
+  {
+    "style": "deep",
+    "voice": "zh-CN-YunjianNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.809,
+    "sha256": "c480f345467f024a2338d2df39830ea86770c3965e8bc6e15134ea0f69ad4e97"
+  },
+  {
+    "style": "deep",
+    "voice": "zh-CN-YunjianNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.233,
+    "sha256": "18e2dd3952dae18aebd1562c6ec3bf2a34cc8108e515bb772cae4f640a377ac1"
+  },
+  {
+    "style": "deep",
+    "voice": "zh-CN-YunjianNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 1.322,
+    "sha256": "609885674b81cd042ba8f740af3acf24c3be7de63a14a5e4fe3918f2ec171bae"
+  },
+  {
+    "style": "deep",
+    "voice": "zh-CN-YunjianNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.242,
+    "sha256": "0b67ea09268bb672833e0c6359040835c2f6a409ba3deb1263cfa0c4c5b19f3a"
+  },
+  {
+    "style": "deep",
+    "voice": "zh-CN-YunjianNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.626,
+    "sha256": "5bc8f6c590ce2c4b91454b938778280bbb23d1952a4e9777310b2bc6154be4e2"
+  },
+  {
+    "style": "deep",
+    "voice": "zh-CN-YunjianNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 4.614,
+    "sha256": "5c252c7b0b30f6d5039f7048e6463e5400fa843e376f6b3adabf7644d3991e55"
+  },
+  {
+    "style": "youthful",
+    "voice": "zh-CN-YunxiaNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.761,
+    "sha256": "e0b4e9b1205f7ffc384d2a7cfc446a9a1bab35617800e6d53e279638c5a9d87c"
+  },
+  {
+    "style": "youthful",
+    "voice": "zh-CN-YunxiaNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 1.311,
+    "sha256": "a0ac0711c41ddd1126c664d4aaf94eaa11d4528d44a1145e3b46bdb3cff22079"
+  },
+  {
+    "style": "youthful",
+    "voice": "zh-CN-YunxiaNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 1.248,
+    "sha256": "20136d86c4170a343187871127c97fb453a4659d34acd65f6ba007bd6dbc4ac0"
+  },
+  {
+    "style": "youthful",
+    "voice": "zh-CN-YunxiaNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 1.263,
+    "sha256": "09f3657d20b23a3705280aa3811ad797810178eda400380cbbd07c7e478838cf"
+  },
+  {
+    "style": "youthful",
+    "voice": "zh-CN-YunxiaNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.476,
+    "sha256": "81d75857c4776e86c919a2323700e4b449b34bd82e3292866a7a57d0577f73d7"
+  },
+  {
+    "style": "youthful",
+    "voice": "zh-CN-YunxiaNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 4.211,
+    "sha256": "19a59e6fc0b859d8c6e34643e88cb15f3730b837692330e8641571533eceec1c"
+  },
+  {
+    "style": "steady",
+    "voice": "zh-CN-YunyangNeural",
+    "action": "fold",
+    "text": "这手我弃了。",
+    "seconds": 1.384,
+    "sha256": "2a5d758de0174070bebc1e01a42240c20454cf4743f3665ba79013e95cedb64a"
+  },
+  {
+    "style": "steady",
+    "voice": "zh-CN-YunyangNeural",
+    "action": "check",
+    "text": "过牌。",
+    "seconds": 0.977,
+    "sha256": "3a8421d866b06bb0bbe8f1701302f7bcaa504026d4020feef0a5ffc5cb4eacd4"
+  },
+  {
+    "style": "steady",
+    "voice": "zh-CN-YunyangNeural",
+    "action": "call",
+    "text": "我跟。",
+    "seconds": 0.914,
+    "sha256": "06dcb00546350eda5ab6bd679a675b8e50656c6f3fee8278c8cbbf657b5bc590"
+  },
+  {
+    "style": "steady",
+    "voice": "zh-CN-YunyangNeural",
+    "action": "raise",
+    "text": "加注。",
+    "seconds": 0.913,
+    "sha256": "e3d7652e108175ba96e5115696ce0925a9b615de970b672cf8dddd7b89340183"
+  },
+  {
+    "style": "steady",
+    "voice": "zh-CN-YunyangNeural",
+    "action": "allin",
+    "text": "我全下！",
+    "seconds": 1.096,
+    "sha256": "01c8d039a1e6b5ff77dbb6ba5bc1453ae177deff1f70ce3766785130ade0654d"
+  },
+  {
+    "style": "steady",
+    "voice": "zh-CN-YunyangNeural",
+    "action": "preview",
+    "text": "这手我跟了。加注！我全下。",
+    "seconds": 3.585,
+    "sha256": "145244f8d83eaf9c79a62b002c73482d7e5f8f0ae516888ea024201d392ce7c2"
+  }
+]

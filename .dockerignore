@@ -1,0 +1,20 @@
+# Only application build inputs enter the Docker build context.
+**
+!package.json
+!package-lock.json
+!index.html
+!tsconfig*.json
+!tsup.config.ts
+!vite.config.ts
+!LICENSE
+!NOTICE
+!THIRD_PARTY_NOTICES.md
+!src/
+!src/**
+!server/
+!server/**
+!shared/
+!shared/**
+!public/
+!public/**
+public/voice/**
