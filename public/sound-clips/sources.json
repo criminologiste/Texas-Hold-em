@@ -1,0 +1,54 @@
+[
+  {
+    "id": "french-check",
+    "name": "我要验牌",
+    "category": "法国赌神",
+    "url": "/sound-clips/french-check.wav",
+    "duration": 1.19,
+    "enabled": true,
+    "builtIn": true,
+    "createdAt": 0,
+    "source": "https://myringtone.app/zh-tw/ringtone/%E6%88%91%E8%A6%81%E9%A9%97%E7%89%8C",
+    "mediaSource": "https://r2.myringtone.app/ringtones/2026/01/21/ee6ca7a89b233c7415f21c9918f84c11.mp3",
+    "sha256": "6a46129b483dce872b08d2aa61a97c944581bc9547b747929a1c306df1113530"
+  },
+  {
+    "id": "french-shoes",
+    "name": "给我擦皮鞋",
+    "category": "法国赌神",
+    "url": "/sound-clips/french-shoes.wav",
+    "duration": 1.141,
+    "enabled": true,
+    "builtIn": true,
+    "createdAt": 0,
+    "source": "https://myringtone.app/zh-tw/ringtone/%E7%B5%A6%E6%88%91%E6%93%A6%E7%9A%AE%E9%9E%8B",
+    "mediaSource": "https://r2.myringtone.app/ringtones/2026/02/06/39b767937317deead87eac6bf86fa0c2.mp3",
+    "sha256": "2fdb1a8d8b6d5fe77fa36b6533d04f14d7a69f6ac61fb94bb4d3eeadb97f8863"
+  },
+  {
+    "id": "french-fair",
+    "name": "牌没有问题",
+    "category": "法国赌神",
+    "url": "/sound-clips/french-fair.wav",
+    "duration": 1.634,
+    "enabled": true,
+    "builtIn": true,
+    "createdAt": 0,
+    "source": "https://myringtone.app/zh-tw/ringtone/%E7%89%8C%E6%B2%92%E6%9C%89%E5%95%8F%E9%A1%8C",
+    "mediaSource": "https://r2.myringtone.app/ringtones/2026/02/09/cd6d71283bfda294bbf326fc1da5add6.mp3",
+    "sha256": "cd4d39cbd104bdc05fb6b6774982881aa18da5f08ad6fd3f1cbe18ab203eece9"
+  },
+  {
+    "id": "french-no-look",
+    "name": "不用看了",
+    "category": "法国赌神",
+    "url": "/sound-clips/french-no-look.wav",
+    "duration": 2.705,
+    "enabled": true,
+    "builtIn": true,
+    "createdAt": 0,
+    "source": "https://myringtone.app/zh-tw/ringtone/%E5%B0%8F%E7%99%9F%E4%B8%89%E4%B8%8D%E7%94%A8%E7%9C%8B%E4%BA%86",
+    "mediaSource": "https://r2.myringtone.app/ringtones/2026/03/11/b1cb18f27899f65c81c52fab43b669b3.mp3",
+    "sha256": "b114efc391175723df987651fa893261722ec748776628a77c3422f0890b2349"
+  }
+]

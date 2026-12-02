@@ -1,0 +1,41 @@
+# Dependencies and generated output
+node_modules/
+/dist/
+/dist-server/
+/coverage/
+/playwright-report/
+/test-results/
+*.tsbuildinfo
+*.log
+
+# Runtime data, local tools and historical work (never publish)
+/data/
+/artifacts/
+/.local/
+/.runtime/
+/.remote/
+/.acme-helper/
+/.tmp*/
+/public/voice/*
+!/public/voice/.gitkeep
+*.tar.gz
+*.tar.xz
+*.zip
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

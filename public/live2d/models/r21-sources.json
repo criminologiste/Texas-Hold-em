@@ -1,0 +1,92 @@
+[
+  {
+    "path": "public\\live2d\\models\\AzurLane\\dunkeerke_2\\dunkeerke_2.model3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/dunkeerke_2/dunkeerke_2.model3.json",
+    "sha256": "864f06bff44622d0bc9b766045836592fd959a928b35cf8864e0208700d26a01"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\dunkeerke_2\\dunkeerke_2.moc3",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/dunkeerke_2/dunkeerke_2.moc3",
+    "sha256": "285585ccfa278d996cf653a466a9df5848601ae7fda7f2cec22d2559314803ee"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\dunkeerke_2\\textures\\texture_00.png",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/dunkeerke_2/textures/texture_00.png",
+    "sha256": "f7946d208f91b5255ca109325cc1a6a307332bf030d0d4f7e815d79853fa9dcd"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\dunkeerke_2\\dunkeerke_2.physics3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/dunkeerke_2/dunkeerke_2.physics3.json",
+    "sha256": "8f2f2548224ddb4542a73d78ac1251a6ee83f16bf0bda6bcc68d2f49c05a2150"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\dunkeerke_2\\motions\\main_1.motion3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/dunkeerke_2/motions/main_1.motion3.json",
+    "sha256": "b65dc7ee41d2da153efd2b9318e0d11587e30b3b13eea36c8edfabea1eba23b5"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\dunkeerke_2\\motions\\idle.motion3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/dunkeerke_2/motions/idle.motion3.json",
+    "sha256": "f3d86cc02d2cb762ce00089390e0ab9254721083b90e422f2653560097214eb9"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\lisailiu_3\\lisailiu_3.model3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/lisailiu_3/lisailiu_3.model3.json",
+    "sha256": "d5b18294b770e983f5e6fd71f885f92dd23ed15ae4d60bb6ff8d28d25f93c912"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\lisailiu_3\\lisailiu_3.moc3",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/lisailiu_3/lisailiu_3.moc3",
+    "sha256": "b1049e43c4cd2b7bf6d28217d74bac2fce03511487e53845fea3c25b1510a987"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\lisailiu_3\\textures\\texture_00.png",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/lisailiu_3/textures/texture_00.png",
+    "sha256": "5a8a8ffd8296583d52a9852239871dd3576a6ffbd5a747981f78ac1e79d1361e"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\lisailiu_3\\lisailiu_3.physics3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/lisailiu_3/lisailiu_3.physics3.json",
+    "sha256": "32bd1a5ef5d39ad8eacd8096ca0ce7ef8e4b7b185fda5fac5eaf50fd0b1408d7"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\lisailiu_3\\motions\\main_1.motion3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/lisailiu_3/motions/main_1.motion3.json",
+    "sha256": "542791ad1ffe3584578e169f8fee0ddd1de0456c79467a1ce9aad5a12500bc84"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\lisailiu_3\\motions\\main_2.motion3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/lisailiu_3/motions/main_2.motion3.json",
+    "sha256": "e0b2fd2594be51325bf06cc2cf1227ef9401f8cf9a905f97922054387a5294a6"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\rangbaer_3\\rangbaer_3.model3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/rangbaer_3/rangbaer_3.model3.json",
+    "sha256": "57a0b9246ebcea29285c1dbf7f87579db072c90a80a2158a94988faf23d8d8a8"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\rangbaer_3\\rangbaer_3.moc3",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/rangbaer_3/rangbaer_3.moc3",
+    "sha256": "5e5d8a3eaf5ef3ba7a06299a974e613f565c4c632e600d47aee5b1d4e8836114"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\rangbaer_3\\textures\\texture_00.png",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/rangbaer_3/textures/texture_00.png",
+    "sha256": "accb7e08e117f5ff51bdc63176c3bdd801c38d078e4ac3aa8e036e651646f4d3"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\rangbaer_3\\rangbaer_3.physics3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/rangbaer_3/rangbaer_3.physics3.json",
+    "sha256": "cb3b82f6aed75e0a820ba89dfff591a9bc31947a74b10cd1c6e9796d2c79cb5e"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\rangbaer_3\\motions\\main_2.motion3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/rangbaer_3/motions/main_2.motion3.json",
+    "sha256": "d40e61104dfd7bcbea819a02392c53c66ce95ebd861aadeedb885751e6501c70"
+  },
+  {
+    "path": "public\\live2d\\models\\AzurLane\\rangbaer_3\\motions\\main_1.motion3.json",
+    "source": "https://raw.githubusercontent.com/Eikanya/Live2d-model/master/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%20Azue%20Lane/Azue%20Lane%28JP%29/rangbaer_3/motions/main_1.motion3.json",
+    "sha256": "eeb58985792bb0e9d2b73f2c525f6383d4ccd21e863a64b2b78f803a92b1b4bb"
+  }
+]

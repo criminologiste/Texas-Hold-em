@@ -1,0 +1,14 @@
+{
+  admin off
+  email {$ACME_EMAIL}
+}
+
+{$POKER_DOMAIN} {
+  encode zstd gzip
+  header {
+    -Server
+    Strict-Transport-Security "max-age=604800"
+    X-Frame-Options "DENY"
+  }
+  reverse_proxy {$POKER_UPSTREAM:127.0.0.1:3200}
+}

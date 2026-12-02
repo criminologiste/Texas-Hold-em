@@ -1,0 +1,13 @@
+Friend Poker / 德州夜局
+
+Original project code is licensed under the Apache License, Version 2.0.
+See LICENSE for the license text.
+
+This repository also contains third-party code, runtimes, models, images
+and audio. Their existing notices and applicable terms remain in force.
+The root license does not relicense those files or grant rights in them.
+See THIRD_PARTY_NOTICES.md for the scope and source index.
+
+The retained live2d-widget control layer is GPL-3.0-or-later. Distribution
+of the combined application requires a compatibility review; the complete
+bundle is not represented as Apache-only.

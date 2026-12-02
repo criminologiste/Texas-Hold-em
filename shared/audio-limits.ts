@@ -1,0 +1,2 @@
+export const MAX_SOUND_SECONDS = 20;
+export const MAX_SOUND_BYTES = 44 + MAX_SOUND_SECONDS * 48000;

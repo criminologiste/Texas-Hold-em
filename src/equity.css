@@ -1,0 +1,72 @@
+.equity-hint { --equity-tone: #aed296; width: min(100%, 145px); min-width: 0; display: grid; gap: 3px; padding: 6px 8px; border: 1px solid #a8c5a429; border-radius: 6px; background: #273c302e; color: #d8e7d2; text-align: left; cursor: pointer; pointer-events: auto; }
+.equity-hint[data-strength="偏弱"], .equity-hint[data-strength="一般"] { --equity-tone: #d4b18c; }
+.equity-hint:hover { background: #39513b66; border-color: #b2c99580; }
+.equity-heading { display: flex; align-items: center; justify-content: space-between; gap: 5px; font-size: 9px; color: #9eaf9f; white-space: nowrap; }
+.equity-value { display: flex; gap: 6px; align-items: baseline; justify-content: space-between; min-width: 0; }
+.equity-value strong { font-size: 15px; font-weight: 650; color: var(--equity-tone); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.equity-value small { font-size: 9px; color: #b4c5ab; white-space: nowrap; }
+.equity-hint.pending .equity-value strong { font-size: 11px; color: #aab8a6; }
+.equity-meter { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; height: 4px; margin: 2px 0 1px; }
+.equity-meter > i { display: block; height: 4px; background: #c8dcc222; border-radius: 1px; overflow: hidden; }
+.equity-meter b { display: block; height: 100%; background: var(--equity-tone); }
+.equity-meter > em { position: absolute; left: var(--average); height: 8px; top: -2px; width: 1px; background: #efcc87; }
+.equity-dialog { width: min(410px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 20px; color: #ecf2e7; background: #17261e; border: 1px solid #8a9b75; border-radius: 12px; overflow: auto; text-align: left; pointer-events: auto; }
+.equity-dialog::backdrop { background: #020b07b8; }
+.equity-dialog > header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.equity-dialog header > div > span { color: #9bac98; font-size: 10px; }
+.equity-dialog h2 { font-size: 20px; margin: 5px 0 0; }
+.equity-overview { display: flex; align-items: baseline; justify-content: center; gap: 14px; margin: 16px 0 4px; }
+.equity-overview > strong { color: #d3e8b0; font-size: 35px; font-variant-numeric: tabular-nums; }
+.equity-overview > span { color: #b8caa9; font-size: 13px; }
+.equity-opponents { text-align: center; color: #a1b89f; font-size: 11px; margin: 8px 0 14px; }
+.equity-known { display: flex; align-items: center; justify-content: center; gap: 7px; margin-bottom: 14px; }
+.equity-known > div { display: flex; gap: 3px; }
+.equity-known > span, .equity-known small { color: #9fb39d; font-size: 10px; }
+.equity-known .playing-card.compact { width: 24px; height: 34px; flex-basis: 24px; }
+.equity-known .card-rank { font-size: 10px; }
+.equity-known .card-suit { font-size: 14px; }
+.equity-outcomes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin-bottom: 14px; }
+.equity-outcomes > div { display: grid; gap: 5px; justify-items: center; padding: 11px 5px; background: #2b403034; border: 1px solid #b2c5a61c; border-radius: 6px; }
+.equity-outcomes strong { font-size: 19px; font-variant-numeric: tabular-nums; }
+.equity-outcomes span { font-size: 10px; color: #a7bda3; }
+.equity-explanation p { font-size: 11px; line-height: 1.7; color: #b4c5ac; margin: 8px 0; }
+.equity-dialog > footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid #ffffff17; margin-top: 14px; }
+.equity-dialog footer > span { font-size: 10px; color: #8fa087; }
+.equity-dialog footer > button { flex-shrink: 0; font-size: 11px; min-height: 35px; background: transparent; color: #e1c58c; border: 0; cursor: pointer; }
+.equity-retry { width: 100%; min-height: 38px; }
+@media (max-width: 600px) and (orientation: portrait) {
+  .equity-hint { padding: 5px; gap: 2px; }
+  .equity-value strong { font-size: 13px; }
+  .equity-value small { font-size: 8px; }
+  .personal-summary:has(.equity-hint) { gap: 3px; padding-bottom: 0; }
+}
+.compact-landscape .personal-summary:has(.equity-hint) { display: flex; justify-content: center; gap: 6px; align-items: center; padding: 0; top: 74px; z-index: 25; }
+.compact-landscape .personal-summary:has(.equity-hint) > span { display: none; }
+.compact-landscape .personal-summary:has(.equity-hint) .hand-hint { min-width: 0; max-width: calc(100% - 68px); }
+.compact-landscape .personal-summary:has(.equity-hint) .hand-hint > svg { display: none; }
+.compact-landscape .personal-summary:has(.equity-hint) .hand-hint > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 10px; }
+.compact-landscape .equity-hint { width: 62px; flex-shrink: 0; padding: 0 3px; gap: 0; border: 0; background: transparent; height: 19px; }
+.compact-landscape .equity-heading, .compact-landscape .equity-value small { display: none; }
+.compact-landscape .equity-value { justify-content: center; line-height: 13px; }
+.compact-landscape .equity-value strong { font-size: 11px; line-height: 13px; }
+.compact-landscape .equity-meter { height: 3px; margin: 1px 0 0; gap: 2px; }
+.compact-landscape .equity-meter > i { height: 3px; }
+.compact-landscape .equity-meter > em { height: 5px; top: -1px; }
+.compact-landscape .equity-dialog { padding: 12px 18px; }
+.compact-landscape .equity-dialog[open] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 5px 16px; }
+.compact-landscape .equity-dialog > header { grid-column: 1 / -1; }
+.compact-landscape .equity-overview { grid-column: 1; grid-row: 2; margin: 4px 0; }
+.compact-landscape .equity-overview > strong { font-size: 25px; }
+.compact-landscape .equity-opponents { grid-column: 1; grid-row: 3; margin: 2px 0; line-height: 1.5; }
+.compact-landscape .equity-known { grid-column: 1; grid-row: 4; margin: 3px 0; gap: 4px; }
+.compact-landscape .equity-known .playing-card.compact { width: 18px; height: 26px; flex-basis: 18px; padding: 2px; }
+.compact-landscape .equity-known .card-rank { font-size: 8px; }
+.compact-landscape .equity-known .card-suit { font-size: 11px; }
+.compact-landscape .equity-outcomes, .compact-landscape .equity-retry { grid-column: 1; grid-row: 5; margin: 3px 0; }
+.compact-landscape .equity-outcomes > div { padding: 5px; gap: 1px; }
+.compact-landscape .equity-explanation { grid-column: 2; grid-row: 2 / 6; align-self: center; }
+.compact-landscape .equity-explanation p { margin: 5px 0; font-size: 10px; }
+.compact-landscape .equity-dialog > footer { grid-column: 1 / -1; grid-row: 6; padding-top: 4px; margin-top: 6px; }
+@media (max-height: 560px) and (orientation: landscape) {
+  .equity-dialog { width: min(550px, calc(100vw - 24px)); }
+}

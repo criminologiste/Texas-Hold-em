@@ -1,0 +1,397 @@
+[
+  {
+    "id": "french-check",
+    "key": "french-check",
+    "name": "我要验牌",
+    "beforeLUFS": "-21.99",
+    "afterLUFS": "-20.00",
+    "peak": "-3.80",
+    "duration": 1.4396666666666667,
+    "status": "remastered"
+  },
+  {
+    "id": "french-shoes",
+    "key": "french-shoes",
+    "name": "给我擦皮鞋",
+    "beforeLUFS": "-22.03",
+    "afterLUFS": "-19.99",
+    "peak": "-6.79",
+    "duration": 1.391,
+    "status": "remastered"
+  },
+  {
+    "id": "french-fair",
+    "key": "french-fair",
+    "name": "牌没有问题",
+    "beforeLUFS": "-22.29",
+    "afterLUFS": "-20.01",
+    "peak": "-7.83",
+    "duration": 1.88375,
+    "status": "remastered"
+  },
+  {
+    "id": "french-no-look",
+    "key": "french-no-look",
+    "name": "小瘪三，不用看了",
+    "beforeLUFS": "-22.04",
+    "afterLUFS": "-20.02",
+    "peak": "-9.89",
+    "duration": 2.95475,
+    "status": "remastered"
+  },
+  {
+    "id": "chow-laugh",
+    "key": "chow-laugh",
+    "name": "经典大笑",
+    "beforeLUFS": "-22.00",
+    "afterLUFS": "-20.00",
+    "peak": "-7.97",
+    "duration": 3.65,
+    "status": "remastered"
+  },
+  {
+    "id": "god-entrance",
+    "key": "god-entrance",
+    "name": "赌神登场",
+    "beforeLUFS": "-22.48",
+    "afterLUFS": "-20.00",
+    "peak": "-8.32",
+    "duration": 4.75,
+    "status": "remastered"
+  },
+  {
+    "id": "CW2Q-zhyqhdc",
+    "key": "cec-what",
+    "name": "干什么？",
+    "beforeLUFS": "-21.03",
+    "afterLUFS": "-20.00",
+    "peak": "-3.32",
+    "duration": 1.6764583333333334,
+    "status": "remastered"
+  },
+  {
+    "id": "h4UGFRS_SEDO",
+    "key": "cec-yes",
+    "name": "是啊",
+    "beforeLUFS": "-22.84",
+    "afterLUFS": "-20.03",
+    "peak": "-2.85",
+    "duration": 1.252375,
+    "status": "remastered"
+  },
+  {
+    "id": "_PQFwiBwPPX-",
+    "key": "cec-support",
+    "name": "不上班你养我吗？",
+    "beforeLUFS": "-21.74",
+    "afterLUFS": "-20.03",
+    "peak": "-3.13",
+    "duration": 3.07125,
+    "status": "remastered"
+  },
+  {
+    "id": "oqOBAYLE30DO",
+    "key": "cec-again",
+    "name": "又怎么啦？",
+    "beforeLUFS": "-20.12",
+    "afterLUFS": "-19.98",
+    "peak": "-3.97",
+    "duration": 2.3625416666666665,
+    "status": "remastered"
+  },
+  {
+    "id": "ZulM7pQxznUW",
+    "key": "zixia-fairy",
+    "name": "神仙也好，妖怪也好",
+    "beforeLUFS": "-21.79",
+    "afterLUFS": "-19.99",
+    "peak": "-3.50",
+    "duration": 2.61,
+    "status": "remastered"
+  },
+  {
+    "id": "xTmhPWnKFKSS",
+    "key": "zixia-follow",
+    "name": "我也会一生一世跟着他",
+    "beforeLUFS": "-22.31",
+    "afterLUFS": "-20.01",
+    "peak": "-3.09",
+    "duration": 3.61,
+    "status": "remastered"
+  },
+  {
+    "id": "TiUtbWur6IpJ",
+    "key": "joey-name",
+    "name": "你叫什么名字？",
+    "beforeLUFS": "-22.51",
+    "afterLUFS": "-19.99",
+    "peak": "-4.35",
+    "duration": 2.0,
+    "status": "remastered"
+  },
+  {
+    "id": "rc31pjiLgxz9",
+    "key": "joey-xiaoqian",
+    "name": "聂小倩",
+    "beforeLUFS": "-20.72",
+    "afterLUFS": "-20.02",
+    "peak": "-3.80",
+    "duration": 2.03,
+    "status": "remastered"
+  },
+  {
+    "id": "m8uK_-4mNOjh",
+    "key": "empress-cannot",
+    "name": "可是臣妾做不到啊",
+    "beforeLUFS": "-21.58",
+    "afterLUFS": "-20.00",
+    "peak": "-7.09",
+    "duration": 2.28,
+    "status": "remastered"
+  },
+  {
+    "id": "CCb5nlOeKgv5",
+    "key": "yitian-scared",
+    "name": "你刚才的样子好恐怖啊",
+    "beforeLUFS": "-22.00",
+    "afterLUFS": "-20.00",
+    "peak": "-6.84",
+    "duration": 2.84,
+    "status": "remastered"
+  },
+  {
+    "id": "ob5EsmxKImmX",
+    "key": "chow-support",
+    "name": "我养你啊！",
+    "beforeLUFS": "-23.12",
+    "afterLUFS": "-20.14",
+    "peak": "-2.85",
+    "duration": 3.412333333333333,
+    "status": "remastered"
+  },
+  {
+    "id": "OLMwVLfYnyde",
+    "key": "shanghai-open",
+    "name": "来，开牌！",
+    "beforeLUFS": "-22.38",
+    "afterLUFS": "-20.03",
+    "peak": "-3.03",
+    "duration": 1.85,
+    "status": "remastered"
+  },
+  {
+    "id": "qvwoqEG78HPp",
+    "key": "shanghai-first",
+    "name": "你先开",
+    "beforeLUFS": "-22.01",
+    "afterLUFS": "-20.06",
+    "peak": "-2.85",
+    "duration": 1.35,
+    "status": "remastered"
+  },
+  {
+    "id": "YTdGVTfIVvy3",
+    "key": "french-shove",
+    "name": "跟你梭哈",
+    "beforeLUFS": "-22.98",
+    "afterLUFS": "-20.00",
+    "peak": "-5.96",
+    "duration": 1.58,
+    "status": "remastered"
+  },
+  {
+    "id": "HiTD-E7zzXsQ",
+    "key": "french-okay",
+    "name": "好，梭哈！",
+    "beforeLUFS": "-21.58",
+    "afterLUFS": "-19.97",
+    "peak": "-2.85",
+    "duration": 1.66,
+    "status": "remastered"
+  },
+  {
+    "id": "ZL7YaJRBpL4i",
+    "key": "tony-finish",
+    "name": "我话讲完",
+    "beforeLUFS": "-19.09",
+    "afterLUFS": "-20.16",
+    "peak": "-2.85",
+    "duration": 2.695,
+    "status": "remastered"
+  },
+  {
+    "id": "ve3D9_zDQf0K",
+    "key": "tony-vote",
+    "name": "谁赞成，谁反对？",
+    "beforeLUFS": "-23.74",
+    "afterLUFS": "-20.16",
+    "peak": "-2.85",
+    "duration": 3.075,
+    "status": "remastered"
+  },
+  {
+    "id": "ajk6akiMrs7B",
+    "key": "blackgold-no",
+    "name": "我反对！",
+    "beforeLUFS": "-22.21",
+    "afterLUFS": "-19.99",
+    "peak": "-4.78",
+    "duration": 1.74,
+    "status": "remastered"
+  },
+  {
+    "id": "aXOZD31R3xmw",
+    "key": "jackie-refuse",
+    "name": "其实我是拒绝的",
+    "beforeLUFS": "-23.10",
+    "afterLUFS": "-20.00",
+    "peak": "-4.79",
+    "duration": 2.38,
+    "status": "remastered"
+  },
+  {
+    "id": "sz-NsBLVz7hi",
+    "key": "jackie-effects",
+    "name": "就不要再加特技上去",
+    "beforeLUFS": "-22.15",
+    "afterLUFS": "-20.00",
+    "peak": "-3.97",
+    "duration": 3.02,
+    "status": "remastered"
+  },
+  {
+    "id": "Y2JKBeCmD4yw",
+    "key": "saint-fold",
+    "name": "我不跟了",
+    "beforeLUFS": "-24.57",
+    "afterLUFS": "-20.15",
+    "peak": "-2.85",
+    "duration": 1.55,
+    "status": "remastered"
+  },
+  {
+    "id": "I6nNB3MBMYf-",
+    "key": "saint-shove",
+    "name": "全梭！",
+    "beforeLUFS": "-23.99",
+    "afterLUFS": "-20.01",
+    "peak": "-4.91",
+    "duration": 2.2,
+    "status": "remastered"
+  },
+  {
+    "id": "Ng8zoAv4y1PA",
+    "key": "saint-again",
+    "name": "再梭一次",
+    "beforeLUFS": "-22.16",
+    "afterLUFS": "-19.99",
+    "peak": "-7.56",
+    "duration": 1.89,
+    "status": "remastered"
+  },
+  {
+    "id": "VFynemH09VIU",
+    "key": "saint-calm",
+    "name": "请冷静一点",
+    "beforeLUFS": "-22.25",
+    "afterLUFS": "-19.99",
+    "peak": "-6.35",
+    "duration": 1.065,
+    "status": "remastered"
+  },
+  {
+    "id": "AP6vxVahpUj6",
+    "key": "knight-start",
+    "name": "我们开始吧",
+    "beforeLUFS": "-21.37",
+    "afterLUFS": "-20.06",
+    "peak": "-2.85",
+    "duration": 3.0,
+    "status": "remastered"
+  },
+  {
+    "id": "jdu8CsPgMzjl",
+    "key": "knight-call",
+    "name": "我跟",
+    "beforeLUFS": "-20.15",
+    "afterLUFS": "-20.42",
+    "peak": "-2.85",
+    "duration": 1.45,
+    "status": "remastered"
+  },
+  {
+    "id": "IOPwNcVPugvP",
+    "key": "knight-shove",
+    "name": "我梭哈",
+    "beforeLUFS": "-18.86",
+    "afterLUFS": "-20.01",
+    "peak": "-4.12",
+    "duration": 1.62,
+    "status": "remastered"
+  },
+  {
+    "id": "NZRGGvFVXlt1",
+    "key": "knight-confidence",
+    "name": "这么有把握？",
+    "beforeLUFS": "-18.82",
+    "afterLUFS": "-20.16",
+    "peak": "-2.85",
+    "duration": 1.48,
+    "status": "remastered"
+  },
+  {
+    "id": "GxzUehNnuZBi",
+    "key": "knight-fear",
+    "name": "你怕了吗？",
+    "beforeLUFS": "-20.06",
+    "afterLUFS": "-20.16",
+    "peak": "-2.85",
+    "duration": 1.37,
+    "status": "remastered"
+  },
+  {
+    "id": "gihANDOvU2XV",
+    "name": "为什么不开牌？",
+    "status": "withdraw-near-silent-source"
+  },
+  {
+    "id": "saint-you-can-fold",
+    "key": "saint-you-can-fold",
+    "name": "你可以不跟",
+    "beforeLUFS": "new",
+    "afterLUFS": "-20.01",
+    "peak": "-5.07",
+    "duration": 1.25,
+    "status": "remastered"
+  },
+  {
+    "id": "knight-wait",
+    "key": "knight-wait",
+    "name": "等等",
+    "beforeLUFS": "new",
+    "afterLUFS": "-20.02",
+    "peak": "-5.28",
+    "duration": 1.4,
+    "status": "remastered"
+  },
+  {
+    "id": "knight-okay",
+    "key": "knight-okay",
+    "name": "好啊，真金不怕火炼",
+    "beforeLUFS": "new",
+    "afterLUFS": "-20.06",
+    "peak": "-2.85",
+    "duration": 2.55,
+    "status": "remastered"
+  },
+  {
+    "id": "knight-belief",
+    "key": "knight-belief",
+    "name": "我这个人不信邪",
+    "beforeLUFS": "new",
+    "afterLUFS": "-20.01",
+    "peak": "-3.86",
+    "duration": 1.87,
+    "status": "remastered"
+  }
+]
