@@ -196,8 +196,10 @@ describe.sequential('realtime server integration', () => {
       const spectatorAccount = await register('watch_spectator', '后来观战');
       const spectator = await post<PlayerSession>('/api/rooms/join', { code: owner.roomCode }, accountHeaders(spectatorAccount));
       expect(spectator.role).toBe('spectator');
-      spectatorSocket = await connect(spectator);
-      const view = await nextState(spectatorSocket, (state) => state.meRole === 'spectator');
+      const spectatorConnection = await connectWithState(spectator);
+      spectatorSocket = spectatorConnection.socket;
+      const view = spectatorConnection.state;
+      expect(view.meRole).toBe('spectator');
       expect(view.players).toHaveLength(2);
       expect(view.spectators.map((member) => member.id)).toContain(spectator.playerId);
       expect(view.players.every((player) => player.cards.every((card) => card === 'XX'))).toBe(true);
@@ -296,8 +298,7 @@ describe.sequential('realtime server integration', () => {
     const leavingSocket = await connect(seatedSessions[0]);
     await emitAck(leavingSocket, 'room:leave', {});
     leavingSocket.disconnect();
-    const promotedSocket = await connect(overflow);
-    const promotedView = await nextState(promotedSocket, (state) => state.meId === overflow.playerId);
+    const { socket: promotedSocket, state: promotedView } = await connectWithState(overflow);
     expect(promotedView.meRole).toBe('player');
     expect(promotedView.players).toHaveLength(8);
     expect(promotedView.spectators).toHaveLength(0);
@@ -331,8 +332,7 @@ describe.sequential('realtime server integration', () => {
     expect(avatarResponse.status).toBe(201);
     const avatarProfile = (await avatarResponse.json()) as AccountProfile;
     expect(avatarProfile.avatarUrl).toMatch(/^\/avatars\//);
-    const profiledSocket = await connect(owner);
-    const profiledView = await nextState(profiledSocket, (state) => Boolean(state.players.find((player) => player.id === owner.playerId)?.avatarUrl));
+    const { socket: profiledSocket, state: profiledView } = await connectWithState(owner);
     expect(profiledView.players.find((player) => player.id === owner.playerId)).toMatchObject({ name: '新名字', avatarUrl: avatarProfile.avatarUrl });
     profiledSocket.disconnect();
     const mismatchedAvatar = await fetch(`${baseUrl}/api/account/avatar`, {
@@ -414,6 +414,20 @@ async function connect(session: PlayerSession): Promise<Socket> {
   const socket = io(baseUrl, { auth: { token: session.token }, transports: ['websocket'], forceNew: true });
   await nextEvent(socket, 'connect', () => true);
   return socket;
+}
+
+async function connectWithState(session: PlayerSession): Promise<{ socket: Socket; state: RoomView }> {
+  const socket = io(baseUrl, { auth: { token: session.token }, transports: ['websocket'], forceNew: true, autoConnect: false });
+  // The connect packet and first room state can arrive in the same transport
+  // batch. Subscribe before connecting so awaiting connect cannot miss the state.
+  const initialState = nextState(socket, (state) => state.meId === session.playerId);
+  socket.connect();
+  try {
+    return { socket, state: await initialState };
+  } catch (error) {
+    socket.disconnect();
+    throw error;
+  }
 }
 
 function nextState(socket: Socket, predicate: (state: RoomView) => boolean) {

@@ -92,7 +92,7 @@ tests/        单元、集成与 Playwright 浏览器测试
 scripts/      本地初始化、仓库检查
 deploy/       systemd / coturn 配置模板
 docs/         架构、开发、部署、接口、规则、素材与维护说明
-.github/      CI、Issue / PR 模板、依赖更新配置
+.github/      CI、Issue / PR 模板
 ~~~
 
 `data/`、构建输出、测试截图、历史发布包及本地运维资料不属于源码提交范围。原有资料保存在本地归档中，没有删除。
